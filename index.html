@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>System Analysis & Design Quiz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-100 text-slate-800 min-h-screen antialiased pb-16">
+    <!-- Sticky Header -->
+    <header
+      class="sticky top-0 z-10 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm"
+    >
+      <div
+        class="max-w-3xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2"
+      >
+        <h1 class="text-lg sm:text-xl font-bold text-slate-900">
+          System Analysis &amp; Design
+        </h1>
+        <div class="flex items-center gap-4 text-sm font-semibold">
+          <span id="progress-text" class="text-slate-500">Answered: 0 / 0</span>
+          <span
+            id="score-text"
+            class="bg-blue-50 text-blue-700 border border-blue-200 px-3 py-1 rounded-full"
+            >Score: 0</span
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Stacked Questions Container -->
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 pt-8">
+      <div id="questions-list" class="flex flex-col gap-6">
+        <p class="text-slate-600 text-center py-8">Loading questions...</p>
+      </div>
+
+      <!-- Bottom Controls -->
+      <div
+        id="bottom-controls"
+        class="hidden mt-8 flex justify-between items-center bg-white border border-slate-200 rounded-xl p-5 shadow-sm"
+      >
+        <p
+          id="summary-text"
+          class="text-sm sm:text-base font-medium text-slate-700"
+        >
+          Answer all questions above to see your final score.
+        </p>
+        <button
+          id="restart-btn"
+          class="bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors cursor-pointer shrink-0"
+        >
+          Reset Quiz
+        </button>
+      </div>
+    </main>
+
+    <script>
+      let questions = [];
+      let answeredCount = 0;
+      let score = 0;
+
+      const progressText = document.getElementById("progress-text");
+      const scoreText = document.getElementById("score-text");
+      const questionsList = document.getElementById("questions-list");
+      const bottomControls = document.getElementById("bottom-controls");
+      const summaryText = document.getElementById("summary-text");
+      const restartBtn = document.getElementById("restart-btn");
+
+      const baseOptionClasses = [
+        "w-full",
+        "text-left",
+        "bg-slate-50",
+        "border-2",
+        "border-slate-300",
+        "rounded-lg",
+        "px-4",
+        "py-3",
+        "text-base",
+        "text-slate-800",
+        "transition-colors",
+        "cursor-pointer",
+        "hover:border-blue-600",
+        "hover:bg-blue-50",
+      ];
+
+      async function loadQuestions() {
+        try {
+          const response = await fetch("questions.json");
+          if (!response.ok) throw new Error("Failed to load questions.json");
+          questions = await response.json();
+
+          if (questions.length === 0) {
+            questionsList.innerHTML =
+              '<p class="text-slate-600 text-center py-8">No questions found in questions.json.</p>';
+            return;
+          }
+
+          renderAllQuestions();
+        } catch (error) {
+          questionsList.innerHTML =
+            '<p class="text-red-600 text-center py-8">Error loading questions.json. Make sure you run this site via a local server (e.g., VS Code Live Server).</p>';
+          console.error(error);
+        }
+      }
+
+      function updateStats() {
+        progressText.textContent = `Answered: ${answeredCount} / ${questions.length}`;
+        scoreText.textContent = `Score: ${score}`;
+
+        if (answeredCount === questions.length) {
+          summaryText.textContent = `Complete! Final Score: ${score} out of ${questions.length}.`;
+        } else {
+          summaryText.textContent = `Answered ${answeredCount} of ${questions.length} questions.`;
+        }
+      }
+
+      function markButtonCorrect(btn) {
+        btn.classList.remove(
+          "bg-slate-50",
+          "border-slate-300",
+          "text-slate-800",
+          "hover:border-blue-600",
+          "hover:bg-blue-50",
+          "cursor-pointer",
+        );
+        btn.classList.add(
+          "bg-green-100",
+          "border-green-600",
+          "text-green-900",
+          "font-semibold",
+          "cursor-default",
+        );
+      }
+
+      function markButtonWrong(btn) {
+        btn.classList.remove(
+          "bg-slate-50",
+          "border-slate-300",
+          "text-slate-800",
+          "hover:border-blue-600",
+          "hover:bg-blue-50",
+          "cursor-pointer",
+        );
+        btn.classList.add(
+          "bg-red-100",
+          "border-red-600",
+          "text-red-900",
+          "cursor-default",
+        );
+      }
+
+      function renderAllQuestions() {
+        answeredCount = 0;
+        score = 0;
+        questionsList.innerHTML = "";
+        bottomControls.classList.remove("hidden");
+        updateStats();
+
+        questions.forEach((item, qIndex) => {
+          const card = document.createElement("article");
+          card.className =
+            "bg-white rounded-xl shadow-sm border border-slate-200 p-6";
+
+          const questionHeading = document.createElement("h2");
+          questionHeading.className =
+            "text-base sm:text-lg font-semibold text-slate-900 leading-relaxed mb-4";
+          questionHeading.textContent = `${qIndex + 1}. ${item.question}`;
+          card.appendChild(questionHeading);
+
+          const optionsContainer = document.createElement("div");
+          optionsContainer.className = "flex flex-col gap-2.5";
+
+          const feedbackBox = document.createElement("div");
+          feedbackBox.className =
+            "hidden mt-4 p-3.5 rounded-lg text-sm leading-relaxed border-l-4";
+
+          item.options.forEach((optionText, optIndex) => {
+            const button = document.createElement("button");
+            button.className = baseOptionClasses.join(" ");
+            button.textContent = optionText;
+
+            button.addEventListener("click", () => {
+              const allButtons = optionsContainer.querySelectorAll("button");
+              allButtons.forEach((btn) => {
+                btn.disabled = true;
+                btn.classList.remove(
+                  "hover:border-blue-600",
+                  "hover:bg-blue-50",
+                  "cursor-pointer",
+                );
+                btn.classList.add("cursor-default");
+              });
+
+              answeredCount++;
+              const isCorrect = optIndex === item.answerIndex;
+
+              if (isCorrect) {
+                score++;
+                markButtonCorrect(button);
+                feedbackBox.classList.remove("hidden");
+                feedbackBox.classList.add(
+                  "bg-green-100",
+                  "border-green-600",
+                  "text-green-900",
+                );
+                feedbackBox.textContent = `Correct! ${item.explanation || ""}`;
+              } else {
+                markButtonWrong(button);
+                markButtonCorrect(allButtons[item.answerIndex]);
+                const correctOptionText = item.options[item.answerIndex];
+                feedbackBox.classList.remove("hidden");
+                feedbackBox.classList.add(
+                  "bg-red-100",
+                  "border-red-600",
+                  "text-red-900",
+                );
+                feedbackBox.textContent = `Wrong. The correct answer is: "${correctOptionText}". ${item.explanation || ""}`;
+              }
+
+              updateStats();
+            });
+
+            optionsContainer.appendChild(button);
+          });
+
+          card.appendChild(optionsContainer);
+          card.appendChild(feedbackBox);
+          questionsList.appendChild(card);
+        });
+      }
+
+      restartBtn.addEventListener("click", () => {
+        renderAllQuestions();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      loadQuestions();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,508 @@
+[
+  {
+    "question": "What is the primary purpose of the Systems Development Life Cycle (SDLC)?",
+    "options": [
+      "To manage daily network security and hardware maintenance for an organization",
+      "To determine how an information system can support business needs, design it, build it, and deliver it to users",
+      "To train end-users on third-party commercial software packages",
+      "To audit financial statements and approve departmental IT budgets"
+    ],
+    "answerIndex": 1,
+    "explanation": "The SDLC is the process of determining how an information system (IS) can support business needs, designing the system, building it, and delivering it to users."
+  },
+  {
+    "question": "Who is considered the key person in the SDLC responsible for analyzing the business situation, identifying opportunities for improvement, and designing an information system to implement them?",
+    "options": [
+      "Database Administrator",
+      "Project Sponsor",
+      "Systems Analyst",
+      "Quality Assurance Engineer"
+    ],
+    "answerIndex": 2,
+    "explanation": "The systems analyst is the key person in the SDLC who analyzes the business situation, identifies improvement opportunities, and designs an IS to implement them."
+  },
+  {
+    "question": "According to the SDLC definition, which of the following reflects the proper sequence of high-level activities?",
+    "options": [
+      "Building the system, designing the system, delivering to users, determining business needs",
+      "Determining how an IS supports business needs, designing the system, building it, and delivering it to users",
+      "Delivering the system to users, analyzing business situations, building it, and identifying improvements",
+      "Designing the system, determining business needs, delivering to users, and building it"
+    ],
+    "answerIndex": 1,
+    "explanation": "The SDLC progresses logically from determining business needs to designing the system, building it, and finally delivering it to users."
+  },
+  {
+    "question": "Which of the following is NOT listed as a core responsibility of a systems analyst during the SDLC?",
+    "options": [
+      "Analyzing the business situation",
+      "Identifying opportunities for improvements",
+      "Designing an information system to implement improvements",
+      "Approving corporate funding and executive staffing budgets"
+    ],
+    "answerIndex": 3,
+    "explanation": "A systems analyst analyzes the business situation, identifies opportunities for improvements, and designs an IS to implement them—approving executive budgets is a management/sponsor role."
+  },
+  {
+    "question": "Which systems analyst skill requires understanding how IT can be applied to business situations?",
+    "options": [
+      "Technical skill",
+      "Business skill",
+      "Analytical skill",
+      "Interpersonal skill"
+    ],
+    "answerIndex": 1,
+    "explanation": "Business skills require a systems analyst to understand how IT can be effectively applied to business situations."
+  },
+  {
+    "question": "According to the slide, what is the core requirement of a systems analyst's analytical skill?",
+    "options": [
+      "Understanding the technical environment and technical foundation",
+      "Translating financial reports into database schemas",
+      "Being a problem solver",
+      "Managing stakeholder communication channels"
+    ],
+    "answerIndex": 2,
+    "explanation": "Analytical skills mean the systems analyst must be a problem solver."
+  },
+  {
+    "question": "Which three aspects are explicitly covered under a systems analyst's technical skills?",
+    "options": [
+      "Technical environment, technical foundation, and technical solution",
+      "Hardware procurement, network administration, and technical support",
+      "Coding proficiency, UI/UX prototyping, and cloud deployment",
+      "System testing, technical documentation, and database indexing"
+    ],
+    "answerIndex": 0,
+    "explanation": "Technical skills require understanding the technical environment, technical foundation, and technical solution."
+  },
+  {
+    "question": "[Scenario / Applied] A systems analyst evaluates a company's legacy order-processing workflow and identifies how a new cloud inventory system could reduce fulfillment delays. Which skill are they primarily demonstrating?",
+    "options": [
+      "Technical skill",
+      "Business skill",
+      "Analytical skill",
+      "Administrative skill"
+    ],
+    "answerIndex": 1,
+    "explanation": "Identifying how an IT solution (cloud inventory system) applies to solve an operational business situation (order-processing delays) demonstrates business skills."
+  },
+  {
+    "question": "Which systems analyst skill requires dealing fairly, honestly, and ethically with other project members, managers, and systems users?",
+    "options": [
+      "Interpersonal skills",
+      "Management skills",
+      "Ethical skills",
+      "Business skills"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ethical skills require a systems analyst to deal fairly, honestly, and ethically with other project members, managers, and systems users."
+  },
+  {
+    "question": "According to the slide, what are the key responsibilities covered under a systems analyst's management skills?",
+    "options": [
+      "Managing people, pressure, and risks",
+      "Managing database backups, server uptime, and code repositories",
+      "Managing corporate payroll, vendor contracts, and office facilities",
+      "Managing user interface layouts and software licensing"
+    ],
+    "answerIndex": 0,
+    "explanation": "Management skills require a systems analyst to manage people, pressure, and risks throughout the project."
+  },
+  {
+    "question": "Which systems analyst skill is directly defined by the need to communicate effectively?",
+    "options": [
+      "Analytical skills",
+      "Technical skills",
+      "Interpersonal skills",
+      "Ethical skills"
+    ],
+    "answerIndex": 2,
+    "explanation": "Interpersonal skills center on the need for a systems analyst to communicate effectively with stakeholders."
+  },
+  {
+    "question": "[Scenario / Applied] During a critical system rollout, a systems analyst discovers a security flaw that could delay the launch. Instead of hiding it to meet the deadline, they transparently report the issue to managers and project members. Which skill are they primarily demonstrating?",
+    "options": [
+      "Technical skill",
+      "Analytical skill",
+      "Ethical skill",
+      "Interpersonal skill"
+    ],
+    "answerIndex": 2,
+    "explanation": "Being transparent and honest with managers and team members—even when it risks a deadline—demonstrates ethical skills."
+  },
+  {
+    "question": "What is the primary focus of a Business analyst?",
+    "options": [
+      "Technical issues surrounding the system",
+      "Business issues surrounding the system",
+      "People and management issues during system installation",
+      "Ensuring the project finishes on time and within budget"
+    ],
+    "answerIndex": 1,
+    "explanation": "A Business analyst focuses on the business issues surrounding the system."
+  },
+  {
+    "question": "What is the primary focus of a System analyst?",
+    "options": [
+      "IS issues surrounding the system",
+      "Eliciting requirements from stakeholders",
+      "Network and hardware infrastructure issues",
+      "Organizational change and user resistance"
+    ],
+    "answerIndex": 0,
+    "explanation": "A System analyst focuses on the IS (information system) issues surrounding the system."
+  },
+  {
+    "question": "Which role focuses specifically on technical issues?",
+    "options": [
+      "Business analyst",
+      "Requirements Analyst",
+      "Infrastructure analyst",
+      "Change management analyst"
+    ],
+    "answerIndex": 2,
+    "explanation": "An Infrastructure analyst focuses on technical issues."
+  },
+  {
+    "question": "What is the primary responsibility of a Change management analyst?",
+    "options": [
+      "Eliciting system requirements from end-users",
+      "Focusing on the people and management issues surrounding the system installation",
+      "Managing server capacity and technical architecture",
+      "Ensuring the project delivers expected financial value within budget"
+    ],
+    "answerIndex": 1,
+    "explanation": "A Change management analyst focuses on the people and management issues surrounding the system installation."
+  },
+  {
+    "question": "Which role ensures that the project is completed on time and within budget, and that the system delivers the expected value to the organization?",
+    "options": [
+      "System analyst",
+      "Business analyst",
+      "Project manager",
+      "Requirements Analyst"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Project manager ensures the project is completed on time and within budget, and that the system delivers the expected value to the organization."
+  },
+  {
+    "question": "What is the main focus of a Requirements Analyst?",
+    "options": [
+      "Eliciting the requirements from the stakeholders associated with the new system",
+      "Resolving technical network bottlenecks during deployment",
+      "Managing organizational resistance to the new software",
+      "Overseeing project schedules and financial budgets"
+    ],
+    "answerIndex": 0,
+    "explanation": "A Requirements Analyst focuses on eliciting the requirements from the stakeholders associated with the new system."
+  },
+  {
+    "question": "[Scenario / Applied] Employees in the accounting department are struggling to adapt to a new ERP software rollout and feel overwhelmed by the workflow changes during installation. Which role is specifically responsible for addressing these people and management issues?",
+    "options": [
+      "Infrastructure analyst",
+      "Change management analyst",
+      "Requirements Analyst",
+      "System analyst"
+    ],
+    "answerIndex": 1,
+    "explanation": "Handling the people and management issues surrounding system installation falls directly under the Change management analyst."
+  },
+  {
+    "question": "How many fundamental phases compose the Systems Development Life Cycle (SDLC)?",
+    "options": [
+      "Three",
+      "Four",
+      "Five",
+      "Six"
+    ],
+    "answerIndex": 1,
+    "explanation": "The SDLC is composed of four fundamental phases: Planning, Analysis, Design, and Implementation."
+  },
+  {
+    "question": "Which of the following lists the four fundamental phases of the SDLC in their exact chronological order?",
+    "options": [
+      "Analysis, Planning, Design, Implementation",
+      "Planning, Design, Analysis, Implementation",
+      "Planning, Analysis, Design, Implementation",
+      "Design, Planning, Implementation, Analysis"
+    ],
+    "answerIndex": 2,
+    "explanation": "The four fundamental phases of the SDLC occur in order: 1) Planning, 2) Analysis, 3) Design, and 4) Implementation."
+  },
+  {
+    "question": "According to the SDLC flow diagram, what initiates the life cycle before the Planning phase, and what is the final outcome following the Implementation phase?",
+    "options": [
+      "Budget Approval → Maintenance",
+      "Idea → System Success",
+      "Feasibility Study → Deployment",
+      "Stakeholder Request → Testing"
+    ],
+    "answerIndex": 1,
+    "explanation": "The SDLC flow diagram starts with an Idea entering the Planning phase and ends with System Success following the Implementation phase."
+  },
+  {
+    "question": "Which phase occurs immediately after Analysis and immediately before Implementation in the SDLC?",
+    "options": [
+      "Planning",
+      "Design",
+      "Idea",
+      "Testing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Design is the third phase of the SDLC, situated directly between Analysis (phase 2) and Implementation (phase 4)."
+  },
+  {
+    "question": "In the SDLC, what is a deliverable?",
+    "options": [
+      "The final compiled software executable installed on user machines",
+      "Specific documents that explain various elements of the system",
+      "A project milestone budget approved by senior management",
+      "The hardware servers required to host the production database"
+    ],
+    "answerIndex": 1,
+    "explanation": "Deliverables are specific documents that explain various elements of the system, produced by each SDLC phase."
+  },
+  {
+    "question": "What is each of the sequential SDLC phases composed of?",
+    "options": [
+      "Independent parallel sprints and ad-hoc user interviews",
+      "Consecutive steps and activities",
+      "Hardware installations and vendor contract negotiations",
+      "Automated unit tests and deployment pipelines"
+    ],
+    "answerIndex": 1,
+    "explanation": "Each sequential SDLC phase is composed of consecutive steps and activities."
+  },
+  {
+    "question": "According to the slide, what do the steps and activities within an SDLC phase rely on to produce deliverables?",
+    "options": [
+      "Executive approvals and external third-party audits",
+      "Appropriate tools and techniques (models & templates)",
+      "End-user training manuals and helpdesk tickets",
+      "Source code repositories and continuous integration servers"
+    ],
+    "answerIndex": 1,
+    "explanation": "Steps and activities rely on appropriate tools and techniques (such as models and templates) to produce deliverables."
+  },
+  {
+    "question": "[Scenario / Applied] During the Analysis phase, a systems analyst uses a standard diagramming model and a structured specification template to document how customer orders flow through the business. What is the resulting document called in SDLC terminology?",
+    "options": [
+      "A feasibility study",
+      "A deliverable",
+      "A technical environment",
+      "A project charter"
+    ],
+    "answerIndex": 1,
+    "explanation": "Any specific document produced using tools and techniques (models & templates) to explain elements of the system is called a deliverable."
+  },
+  {
+    "question": "What is the fundamental purpose of the Planning Phase in the SDLC?",
+    "options": [
+      "Writing production source code and running integration tests",
+      "Understanding why an information system should be built and determining how the project team will go about building it",
+      "Installing network hardware and training end-users on the finished interface",
+      "Eliciting detailed database schemas from external vendors"
+    ],
+    "answerIndex": 1,
+    "explanation": "The Planning Phase is the fundamental process of understanding why an information system should be built and determining how the project team will go about building it."
+  },
+  {
+    "question": "In the context of the Planning Phase, what is an Opportunity?",
+    "options": [
+      "A real or anticipated issue that requires immediate corrective action",
+      "A mandatory rule imposed by government regulations regardless of user feedback",
+      "A chance to improve a situation despite the absence of complaints",
+      "A budget surplus discovered during the Implementation phase"
+    ],
+    "answerIndex": 2,
+    "explanation": "Opportunities are chances to improve a situation despite the absence of complaints."
+  },
+  {
+    "question": "Which category of \"problems that need solving\" refers to changing a situation by management, government, or some external influence—regardless of whether anyone has complained about the current situation?",
+    "options": [
+      "Problems",
+      "Opportunities",
+      "Directives",
+      "Deliverables"
+    ],
+    "answerIndex": 2,
+    "explanation": "Directives are requirements to change a situation imposed by management, government, or some external influence regardless of whether anyone has complained."
+  },
+  {
+    "question": "How are Problems (as a specific subcategory) defined in the Planning Phase?",
+    "options": [
+      "Improvements suggested when users have zero complaints",
+      "Mandatory mandates issued solely by government agencies",
+      "Issues, either real or anticipated, that require corrective action",
+      "Technical bugs found after system deployment"
+    ],
+    "answerIndex": 2,
+    "explanation": "Problems are either real or anticipated issues that require corrective action."
+  },
+  {
+    "question": "[Scenario / Applied] A government tax authority passes a new law requiring all retail businesses to submit digital e-invoices starting next quarter, even though existing store owners are completely satisfied with their current paper receipt system. Under which category does this project driver fall?",
+    "options": [
+      "Problems",
+      "Opportunities",
+      "Directives",
+      "Deliverables"
+    ],
+    "answerIndex": 2,
+    "explanation": "Because the change is mandated by government regulation regardless of whether anyone complained about the current system, it is classified as a Directive."
+  },
+  {
+    "question": "What are the two steps that compose the Planning Phase in their proper order?",
+    "options": [
+      "Project management, followed by project initiation",
+      "Project initiation, followed by project management",
+      "System analysis, followed by feasibility testing",
+      "Stakeholder elicitation, followed by work plan staffing"
+    ],
+    "answerIndex": 1,
+    "explanation": "The planning phase consists of two sequential steps: 1) project initiation, followed by 2) project management."
+  },
+  {
+    "question": "What is the primary goal of project initiation during the planning phase?",
+    "options": [
+      "Creating a work plan and assigning team members to tasks",
+      "Identifying the system's business value to the organization (how it will lower costs or increase revenues)",
+      "Putting control techniques in place to monitor the team throughout the SDLC",
+      "Designing the database architecture and user interface wireframes"
+    ],
+    "answerIndex": 1,
+    "explanation": "During project initiation, the system's business value to the organization is identified by determining how it will lower costs or increase revenues."
+  },
+  {
+    "question": "Which of the following actions does the project manager perform during the project management step of the planning phase?",
+    "options": [
+      "Creates a work plan, staffs the project, and puts techniques in place to control and direct the project through the entire SDLC",
+      "Calculates whether the new system will lower operational costs or increase revenues",
+      "Conducts end-user training sessions and deploys the system to production",
+      "Writes the functional requirements specification document"
+    ],
+    "answerIndex": 0,
+    "explanation": "During project management, the project manager creates a work plan, staffs the project, and establishes techniques to control and direct the project through the entire SDLC."
+  },
+  {
+    "question": "[Scenario / Applied] Before approving a new automated warehouse tracking system, executives ask the project team to demonstrate whether the system will save enough labor hours to lower operating costs. Which step of the planning phase addresses this question?",
+    "options": [
+      "Project management",
+      "Project initiation",
+      "System design",
+      "System implementation"
+    ],
+    "answerIndex": 1,
+    "explanation": "Demonstrating how a system will lower costs or increase revenues identifies its business value, which happens during project initiation."
+  },
+  {
+    "question": "Which set of questions does the Analysis Phase specifically answer?",
+    "options": [
+      "Why the system should be built and how the project team will build it",
+      "Who will use the system, what the system will do, and where and when it will be used",
+      "How much the hardware will cost and which programming language will be used",
+      "When the system will be retired and who will maintain the servers"
+    ],
+    "answerIndex": 1,
+    "explanation": "The analysis phase answers the questions of who will use the system, what the system will do, and where and when it will be used."
+  },
+  {
+    "question": "Which three core activities does the project team perform during the Analysis Phase?",
+    "options": [
+      "Staffs the project, creates a work plan, and establishes control techniques",
+      "Investigates any current system(s), identifies improvement opportunities, and develops a concept for the new system",
+      "Writes production code, tests user interfaces, and trains end-users",
+      "Configures network infrastructure, migrates legacy databases, and approves budgets"
+    ],
+    "answerIndex": 1,
+    "explanation": "During the analysis phase, the project team investigates any current system(s), identifies improvement opportunities, and develops a concept for the new system."
+  },
+  {
+    "question": "How does the focus of the Analysis Phase differ from that of the Planning Phase?",
+    "options": [
+      "Planning answers who, what, where, and when; Analysis answers why and how",
+      "Planning answers why the system should be built and how the team will build it; Analysis answers who will use it, what it will do, and where and when it will be used",
+      "Planning develops the system concept; Analysis creates the project work plan and staffing schedule",
+      "Planning investigates current systems; Analysis delivers the finished software to end-users"
+    ],
+    "answerIndex": 1,
+    "explanation": "Planning addresses why the system should be built and how the team will build it, whereas Analysis determines who will use it, what it will do, and where and when it will be used."
+  },
+  {
+    "question": "[Scenario / Applied] A project team interviews hospital nurses to understand their shift schedules, examines the existing paper patient-charting workflow to spot bottlenecks, and outlines what features a new tablet app needs across hospital wards. Which SDLC phase are they currently in?",
+    "options": [
+      "Planning Phase",
+      "Analysis Phase",
+      "Design Phase",
+      "Implementation Phase"
+    ],
+    "answerIndex": 1,
+    "explanation": "Investigating the current paper system, identifying bottlenecks, and defining who will use the system, what it will do, and where/when it will be used are all core Analysis Phase activities."
+  },
+  {
+    "question": "What are the three steps of the Analysis Phase in their proper chronological order?",
+    "options": [
+      "Requirements gathering, Analysis strategy, System proposal",
+      "Analysis strategy, Requirements gathering, System proposal",
+      "System proposal, Analysis strategy, Requirements gathering",
+      "Project initiation, Requirements gathering, System proposal"
+    ],
+    "answerIndex": 1,
+    "explanation": "The three steps of the Analysis Phase occur in order: 1) Analysis strategy, 2) Requirements gathering, and 3) System proposal."
+  },
+  {
+    "question": "Which step of the Analysis Phase involves studying the current system and its problems, and envisioning ways to design a new system to guide the project team's efforts?",
+    "options": [
+      "Analysis strategy",
+      "Requirements gathering",
+      "System proposal",
+      "Project initiation"
+    ],
+    "answerIndex": 0,
+    "explanation": "Analysis strategy is developed to guide the project team's efforts by studying the current system and its problems and envisioning ways to design a new system."
+  },
+  {
+    "question": "What is the direct output of analyzing the information collected during Requirements gathering?",
+    "options": [
+      "A project work plan and staffing schedule",
+      "A concept for a new system, which is used to build a set of analysis models",
+      "A final financial budget approved by the government",
+      "A compiled software executable ready for user testing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Analyzing the information from requirements gathering leads to developing a concept for a new system, which is then used to build a set of analysis models."
+  },
+  {
+    "question": "To whom is the System proposal presented at the end of the Analysis Phase, and what is their role?",
+    "options": [
+      "End-users, who install the software on their workstations",
+      "The project sponsor and other key individuals, who decide whether the project should continue to move forward",
+      "Infrastructure analysts, who configure server hardware and network bandwidth",
+      "External vendors, who write the source code for the system"
+    ],
+    "answerIndex": 1,
+    "explanation": "The system proposal is presented to the project sponsor and other key individuals who decide whether the project should continue to move forward."
+  },
+  {
+    "question": "[Cross-Concept / Synthesis] How do the steps of the Planning Phase differ from the steps of the Analysis Phase?",
+    "options": [
+      "Planning consists of Project initiation and Project management; Analysis consists of Analysis strategy, Requirements gathering, and System proposal",
+      "Planning consists of Analysis strategy and System proposal; Analysis consists of Project initiation and Requirements gathering",
+      "Planning produces analysis models; Analysis produces the project work plan and staffing schedule",
+      "Planning determines who, what, where, and when; Analysis determines why the system should be built"
+    ],
+    "answerIndex": 0,
+    "explanation": "The Planning Phase has two steps (Project initiation and Project management), whereas the Analysis Phase has three steps (Analysis strategy, Requirements gathering, and System proposal)."
+  },
+  {
+    "question": "[Scenario / Cross-Concept] A Requirements Analyst finishes interviewing stakeholders, and the team uses that information to build a set of analysis models (which serve as phase deliverables) before presenting a System proposal to the project sponsor. Which SDLC phase and step is the team transitioning between?",
+    "options": [
+      "From Project initiation to Project management in the Planning Phase",
+      "From Requirements gathering to System proposal in the Analysis Phase",
+      "From Analysis strategy to System Design in the Design Phase",
+      "From System proposal to Implementation in the Implementation Phase"
+    ],
+    "answerIndex": 1,
+    "explanation": "Building analysis models from stakeholder requirements happens during Requirements gathering, which directly precedes presenting the System proposal to the project sponsor in the Analysis Phase."
+  }
+]
