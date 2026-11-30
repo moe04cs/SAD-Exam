@@ -504,5 +504,830 @@
     ],
     "answerIndex": 1,
     "explanation": "Building analysis models from stakeholder requirements happens during Requirements gathering, which directly precedes presenting the System proposal to the project sponsor in the Analysis Phase."
+  },
+  {
+    "question": "What does the Design Phase of the SDLC decide?",
+    "options": [
+      "Why the information system should be built and how the team will manage the schedule",
+      "Who will use the system, what the system will do, and where and when it will be used",
+      "How the system will operate in terms of technical components such as hardware, software, network infrastructure, user interface, and databases",
+      "Whether the project sponsor should approve the initial system request"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Design Phase decides how the system will operate in terms of technical components: hardware, software, network infrastructure, user interface, forms, reports, programs, databases, and files."
+  },
+  {
+    "question": "Which three groups of technical components are decided during the Design Phase?",
+    "options": [
+      "Hardware/software/network infrastructure; user interface/forms/reports; and specific programs/databases/files",
+      "Project charter; staffing plan; and risk assessment",
+      "Business need; business requirements; and business value",
+      "Technical feasibility; economic feasibility; and organizational feasibility"
+    ],
+    "answerIndex": 0,
+    "explanation": "The Design Phase covers three technical groups: infrastructure (hardware, software, network), interface (UI, forms, reports), and software/data (programs, databases, files)."
+  },
+  {
+    "question": "What are the four steps of the Design Phase in chronological order?",
+    "options": [
+      "Architecture Design, Design Strategy, Program Design, Database and File Specifications",
+      "Design Strategy, Architecture Design, Database and File Specifications, Program Design",
+      "System Construction, Installation, Support Plan, Program Design",
+      "Design Strategy, Program Design, Architecture Design, Database and File Specifications"
+    ],
+    "answerIndex": 1,
+    "explanation": "The four steps of the Design Phase occur in order: 1) Design Strategy, 2) Architecture Design, 3) Database and File Specifications, and 4) Program Design."
+  },
+  {
+    "question": "What does the Design Strategy step clarify?",
+    "options": [
+      "What programs need to be written and what they will do",
+      "What and where the data will be stored",
+      "Whether the system will be developed by the company or outside the company (outsourcing firms)",
+      "The hardware, software, and network infrastructure that will be used"
+    ],
+    "answerIndex": 2,
+    "explanation": "Design Strategy clarifies whether the system will be developed internally by the company or externally by outsourcing firms."
+  },
+  {
+    "question": "Which step of the Design Phase describes the hardware, software, and network infrastructure that will be used?",
+    "options": [
+      "Design Strategy",
+      "Architecture Design",
+      "Database and File Specifications",
+      "Program Design"
+    ],
+    "answerIndex": 1,
+    "explanation": "Architecture Design describes the hardware, software, and network infrastructure that will be used."
+  },
+  {
+    "question": "Which step of the Design Phase defines what and where the data will be stored?",
+    "options": [
+      "Database and File Specifications",
+      "Program Design",
+      "Architecture Design",
+      "Design Strategy"
+    ],
+    "answerIndex": 0,
+    "explanation": "Database and File Specifications define what data will be stored and where it will be stored."
+  },
+  {
+    "question": "What does the Program Design step define?",
+    "options": [
+      "Whether the project will be outsourced",
+      "What programs need to be written and what they will do",
+      "How end-users will be trained after installation",
+      "The network bandwidth required between branches"
+    ],
+    "answerIndex": 1,
+    "explanation": "Program Design defines what programs need to be written and what each program will do."
+  },
+  {
+    "question": "What happens to the system during the Implementation Phase?",
+    "options": [
+      "It is either developed or purchased (in the case of packaged software), tested, installed, and users are trained and educated",
+      "The current system is investigated and improvement opportunities are identified",
+      "The system proposal is presented to the project sponsor for approval",
+      "The project work plan and staffing plan are first created"
+    ],
+    "answerIndex": 0,
+    "explanation": "During the Implementation Phase, the system is either developed or purchased, tested, and installed, followed by user training and education."
+  },
+  {
+    "question": "Which phase of the SDLC is usually the longest and most expensive part of the process?",
+    "options": [
+      "Planning Phase",
+      "Analysis Phase",
+      "Design Phase",
+      "Implementation Phase"
+    ],
+    "answerIndex": 3,
+    "explanation": "The Implementation Phase is usually the longest and most expensive part of the SDLC."
+  },
+  {
+    "question": "What are the three steps of the Implementation Phase in chronological order?",
+    "options": [
+      "Installation, System Construction, Support Plan",
+      "System Construction, Installation, Support Plan",
+      "System Construction, Support Plan, Installation",
+      "Program Design, Installation, Support Plan"
+    ],
+    "answerIndex": 1,
+    "explanation": "The Implementation Phase has three steps: 1) System Construction, 2) Installation, and 3) Support Plan."
+  },
+  {
+    "question": "What occurs during the System Construction step of the Implementation Phase?",
+    "options": [
+      "The old system is turned off and the new one is turned on",
+      "The system is built and tested to make sure it performs as designed",
+      "A post-implementation review is conducted",
+      "Database specifications are written"
+    ],
+    "answerIndex": 1,
+    "explanation": "During System Construction, the system is built and tested to ensure it performs as designed."
+  },
+  {
+    "question": "How is the Installation step defined in the Implementation Phase?",
+    "options": [
+      "Writing program code and running unit tests",
+      "Turning off the old system and turning on the new one",
+      "Establishing a systematic way to identify future system changes",
+      "Purchasing servers and network cables"
+    ],
+    "answerIndex": 1,
+    "explanation": "During Installation, the old system is turned off and the new one is turned on."
+  },
+  {
+    "question": "What two components are included in the Support Plan step?",
+    "options": [
+      "A post-implementation review and a systematic way for identifying changes needed for the system",
+      "System testing and user education",
+      "Hardware acquisition and data conversion",
+      "Project initiation and project management"
+    ],
+    "answerIndex": 0,
+    "explanation": "The Support Plan includes a post-implementation review as well as a systematic way for identifying changes needed for the system."
+  },
+  {
+    "question": "What are the primary outputs of the Planning Phase?",
+    "options": [
+      "System Request with feasibility study, and the project plan",
+      "System proposal and analysis models",
+      "Architecture design and database specifications",
+      "Installed software and post-implementation review"
+    ],
+    "answerIndex": 0,
+    "explanation": "The primary outputs of the Planning Phase are the System Request (with the feasibility study) and the project plan."
+  },
+  {
+    "question": "When is an information system project identified?",
+    "options": [
+      "When programmers finish writing code",
+      "When someone in the organization identifies a business need to build a system (such as leveraging emerging technologies like cloud computing or RFID)",
+      "When the steering committee rejects a feasibility study",
+      "During the post-implementation review"
+    ],
+    "answerIndex": 1,
+    "explanation": "A project is identified when someone in the organization identifies a business need to build a system, often to leverage emerging technologies like cloud computing or RFID."
+  },
+  {
+    "question": "Which of the following is NOT a responsibility of the Project Sponsor?",
+    "options": [
+      "Serving as the primary point of contact for the project team",
+      "Working throughout the SDLC to ensure the project moves in the right direction from a business perspective",
+      "Having the insights needed to determine the business value gained from the system",
+      "Writing the low-level program code and configuring network servers"
+    ],
+    "answerIndex": 3,
+    "explanation": "The project sponsor has an interest in the system's success, serves as the primary point of contact, keeps the project aligned with business goals, and determines business value—they do not write code."
+  },
+  {
+    "question": "What is a System Request?",
+    "options": [
+      "A document that describes the business reasons for building a system and the value (benefits) that the system is expected to provide",
+      "A detailed technical blueprint of database tables and network topology",
+      "A list of coding standards enforced on programmers",
+      "A schedule of weekly team status meetings"
+    ],
+    "answerIndex": 0,
+    "explanation": "A System Request is the document that describes the business reasons for building a system and the expected business value (benefits)."
+  },
+  {
+    "question": "What are the five elements of a System Request?",
+    "options": [
+      "Project sponsor, business need, business requirements, business value, and special issues",
+      "Technical feasibility, economic feasibility, organizational feasibility, ROI, and BEP",
+      "Work plan, staffing plan, standards list, project charter, and risk assessment",
+      "Planning, analysis, design, implementation, and maintenance"
+    ],
+    "answerIndex": 0,
+    "explanation": "The five elements of a System Request are: 1) Project sponsor, 2) Business need, 3) Business requirements, 4) Business value, and 5) Special issues."
+  },
+  {
+    "question": "In a System Request, what is the difference between 'Business need' and 'Business requirements'?",
+    "options": [
+      "Business need presents the reasons prompting the project; Business requirements refer to the business capabilities that the system will need to have",
+      "Business need lists tangible dollar benefits; Business requirements list project deadlines",
+      "Business need identifies the project sponsor; Business requirements identify external constraints",
+      "Business need describes technical hardware; Business requirements describe programming languages"
+    ],
+    "answerIndex": 0,
+    "explanation": "Business need explains why the project is prompted, while business requirements specify the capabilities the system must have."
+  },
+  {
+    "question": "What is the purpose of the 'Special issues' element on a System Request?",
+    "options": [
+      "To list the salaries of all development team members",
+      "To serve as a catchall category for other information (such as constraints or deadlines) that should be considered in assessing the project",
+      "To calculate the project's Net Present Value",
+      "To define user interface tab orders"
+    ],
+    "answerIndex": 1,
+    "explanation": "Special issues act as a catchall category for additional information or constraints that should be considered when assessing the project."
+  },
+  {
+    "question": "What happens immediately after the completed System Request is submitted to the approval committee (steering committee)?",
+    "options": [
+      "Programmers begin writing code immediately",
+      "The committee reviews the system request and decides whether to investigate the proposed project further by conducting a feasibility analysis",
+      "The old system is shut down",
+      "The project charter is signed by end-users"
+    ],
+    "answerIndex": 1,
+    "explanation": "The approval committee (steering committee) reviews the System Request and decides whether to proceed to the next step: conducting a feasibility analysis."
+  },
+  {
+    "question": "What two purposes does Feasibility Analysis serve?",
+    "options": [
+      "It guides the organization in determining whether to proceed with a project and identifies important risks that must be managed if approved",
+      "It replaces the Design Phase and generates final source code",
+      "It trains end-users and conducts post-implementation reviews",
+      "It assigns daily programming tasks and tracks hours worked"
+    ],
+    "answerIndex": 0,
+    "explanation": "Feasibility analysis guides the decision on whether to proceed with a project and identifies important project risks that must be managed."
+  },
+  {
+    "question": "What are the three main areas assessed in a Feasibility Analysis, and what deliverable do they produce?",
+    "options": [
+      "Technical, Economic, and Organizational (Operational) feasibility; combined into a feasibility study submitted at the end of project initiation",
+      "Hardware, Software, and Network feasibility; combined into an architecture design",
+      "Cost, Schedule, and Scope feasibility; combined into a project charter",
+      "Strategic, Tactical, and Operational feasibility; combined into a system proposal"
+    ],
+    "answerIndex": 0,
+    "explanation": "Technical, Economic, and Organizational (Operational) feasibility evaluations are combined into a feasibility study deliverable submitted to the approval committee at the end of project initiation."
+  },
+  {
+    "question": "How is Technical Feasibility defined, and what core question does it answer?",
+    "options": [
+      "The extent to which the system can be successfully designed, developed, and installed by the IT group; answers 'Can we build it?'",
+      "A cost-benefit analysis comparing inflows and outflows; answers 'Should we build the system?'",
+      "How well the system will be accepted by users; answers 'If we build it, will they come?'",
+      "How quickly the team can write user stories; answers 'When will it launch?'"
+    ],
+    "answerIndex": 0,
+    "explanation": "Technical feasibility is a technical risk analysis assessing whether the IT group can design, develop, and install the system ('Can we build it?')."
+  },
+  {
+    "question": "Which four factors must be considered when assessing Technical Feasibility risks?",
+    "options": [
+      "Familiarity with the application, familiarity with the technology, project size, and compatibility with existing technology",
+      "Development costs, operational costs, tangible benefits, and intangible benefits",
+      "ROI, BEP, NPV, and cumulative cash flow",
+      "Project champion, system users, suppliers, and competitors"
+    ],
+    "answerIndex": 0,
+    "explanation": "Technical feasibility evaluates: 1) familiarity with the application, 2) familiarity with the technology, 3) project size, and 4) compatibility of the new system with existing technology."
+  },
+  {
+    "question": "What is another name for Economic Feasibility analysis, and what core question does it attempt to answer?",
+    "options": [
+      "Technical risk analysis; answers 'Can we build it?'",
+      "Cost-benefit analysis; answers 'Should we build the system?'",
+      "Stakeholder analysis; answers 'If we build it, will they come?'",
+      "Work breakdown analysis; answers 'Who will build it?'"
+    ],
+    "answerIndex": 1,
+    "explanation": "Economic feasibility is also called a cost-benefit analysis and attempts to answer 'Should we build the system?'"
+  },
+  {
+    "question": "What are the four steps to conduct an Economic Feasibility analysis in order?",
+    "options": [
+      "Identify Costs and Benefits, Assign Values to Costs and Benefits, Determine Cash Flow, Assess Project's Economic Value",
+      "Determine Cash Flow, Identify Costs and Benefits, Assess Project's Economic Value, Assign Values to Costs and Benefits",
+      "Assign Values, Calculate ROI, Identify Risks, Submit System Request",
+      "Identify Tangible Benefits, Identify Intangible Benefits, Calculate NPV, Write Project Charter"
+    ],
+    "answerIndex": 0,
+    "explanation": "The four steps are: 1) Identify Costs and Benefits, 2) Assign Values to Costs and Benefits, 3) Determine Cash Flow, and 4) Assess Project's Economic Value (ROI, BEP, NPV)."
+  },
+  {
+    "question": "What are the three metrics used in Step 4 of Economic Feasibility to assess a project's economic value?",
+    "options": [
+      "Return on Investment (ROI), Break-Even Point (BEP), and Net Present Value (NPV)",
+      "Gross Margin, Operating Income, and Earnings Per Share",
+      "Technical Risk, Project Size, and Compatibility",
+      "Duration Variance, Critical Path, and Task Dependency"
+    ],
+    "answerIndex": 0,
+    "explanation": "A project's economic value is assessed using Return on Investment (ROI), Break-Even Point (BEP), and Net Present Value (NPV)."
+  },
+  {
+    "question": "Into which four categories are costs and benefits broken down during economic feasibility?",
+    "options": [
+      "Development costs, operational costs, tangible benefits, and intangible benefits",
+      "Fixed costs, variable costs, sunk costs, and opportunity costs",
+      "Hardware costs, software costs, labor costs, and training costs",
+      "Direct benefits, indirect benefits, short-term benefits, and long-term benefits"
+    ],
+    "answerIndex": 0,
+    "explanation": "Costs and benefits are categorized into development costs, operational costs, tangible benefits, and intangible benefits."
+  },
+  {
+    "question": "What distinguishes a tangible value from an intangible value?",
+    "options": [
+      "Tangible value can be quantified and measured easily in dollars; intangible value results from an intuitive belief in important, hard-to-measure benefits",
+      "Tangible value occurs only in Year 0; intangible value occurs only in Year 5",
+      "Tangible value applies only to hardware; intangible value applies only to software",
+      "Tangible value is an expense; intangible value is always a revenue stream"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tangible values can be easily quantified and measured (e.g., reduction in operating costs), whereas intangible values are hard-to-measure benefits based on intuitive belief (e.g., increased brand recognition)."
+  },
+  {
+    "question": "Which of the following is an example of a Development Cost?",
+    "options": [
+      "Software upgrades and annual licensing fees",
+      "Operational team salaries and communications charges",
+      "Development team salaries, consultant fees, and data conversion costs",
+      "Ongoing hardware repairs"
+    ],
+    "answerIndex": 2,
+    "explanation": "Development team salaries, consultant fees, development training, initial hardware/software, vendor installation, office space/equipment, and data conversion costs are Development Costs."
+  },
+  {
+    "question": "Which of the following is an example of an Operational Cost?",
+    "options": [
+      "Data conversion costs",
+      "Vendor installation",
+      "Software upgrades, software licensing fees, hardware repairs, and user training",
+      "Development team salaries"
+    ],
+    "answerIndex": 2,
+    "explanation": "Software upgrades, licensing fees, hardware repairs/upgrades, operational team salaries, communications charges, and user training are ongoing Operational Costs."
+  },
+  {
+    "question": "Which of the following is an example of a Tangible Benefit versus an Intangible Benefit?",
+    "options": [
+      "Tangible: Reductions in staff and inventory; Intangible: Increased brand recognition and improved customer service",
+      "Tangible: Higher quality products; Intangible: Increased sales",
+      "Tangible: Better supplier relations; Intangible: Reductions in IT costs",
+      "Tangible: Increased market share; Intangible: Better supplier prices"
+    ],
+    "answerIndex": 0,
+    "explanation": "Increased sales, reductions in staff/inventory/IT costs, and better supplier prices are Tangible Benefits; increased market share, brand recognition, higher product quality, improved customer service, and better supplier relations are Intangible Benefits."
+  },
+  {
+    "question": "Over how many years does a formal cost-benefit analysis usually project cash flow?",
+    "options": [
+      "One year",
+      "Three to five years",
+      "Ten to fifteen years",
+      "Six months"
+    ],
+    "answerIndex": 1,
+    "explanation": "A formal cost-benefit analysis usually contains costs and benefits over three to five years to show cash flow over time."
+  },
+  {
+    "question": "How are annual Net Cash Flow and Cumulative Net Cash Flow calculated?",
+    "options": [
+      "Net cash flow = cash inflow - cash outflow; Cumulative net cash flow = sum of net cash flows from Year 0 up to that year",
+      "Net cash flow = Total Benefits / Total Costs; Cumulative net cash flow = Net cash flow * 3",
+      "Net cash flow = Development costs - Operational costs; Cumulative net cash flow = Total Benefits - Development costs",
+      "Net cash flow = cash inflow + cash outflow; Cumulative net cash flow = cash inflow - cash outflow"
+    ],
+    "answerIndex": 0,
+    "explanation": "Annual net cash flow equals cash inflow (benefits) minus cash outflow (costs), and cumulative net cash flow is the running total of net cash flows across the years."
+  },
+  {
+    "question": "What is the formula for Return on Investment (ROI)?",
+    "options": [
+      "ROI = Total Costs / Total Benefits",
+      "ROI = (Total Benefits - Total Costs) / Total Costs",
+      "ROI = (Total Benefits + Total Costs) / Total Benefits",
+      "ROI = Net Cash Flow / Number of Years"
+    ],
+    "answerIndex": 1,
+    "explanation": "ROI = (Total Benefits - Total Costs) / Total Costs."
+  },
+  {
+    "question": "Using the slide's simple cash flow projection (Total Benefits = $152,000; Total Costs = $138,000), what is the ROI?",
+    "options": [
+      "9.21%",
+      "10.14%",
+      "14.10%",
+      "25.00%"
+    ],
+    "answerIndex": 1,
+    "explanation": "ROI = (152,000 - 138,000) / 138,000 = 14,000 / 138,000 = 10.14%."
+  },
+  {
+    "question": "What is the formula for Break-Even Point (BEP) in the year in which Cumulative Cash Flow turns positive?",
+    "options": [
+      "BEP = Number of years of negative cash flow + (That year's Net Cash Flow - That year's Cumulative Cash Flow) / That year's Net Cash Flow",
+      "BEP = Total Costs / Annual Net Cash Flow",
+      "BEP = Number of years of positive cash flow - (Cumulative Cash Flow / Total Benefits)",
+      "BEP = (Total Benefits - Total Costs) / Number of Years"
+    ],
+    "answerIndex": 0,
+    "explanation": "BEP = Years of negative cash flow + (That year's Net Cash Flow - That year's Cumulative Cash Flow) / That year's Net Cash Flow."
+  },
+  {
+    "question": "How is Organizational Feasibility defined, and what question does it answer?",
+    "options": [
+      "How well the system will ultimately be accepted by its users and incorporated into ongoing operations; answers 'If we build it, will they come?'",
+      "Whether the IT department has enough programmers; answers 'Can we build it?'",
+      "Whether the project will yield a positive ROI; answers 'Should we build the system?'",
+      "Whether the servers can handle peak load; answers 'Will it scale?'"
+    ],
+    "answerIndex": 0,
+    "explanation": "Organizational feasibility measures how well the system will be accepted by users and incorporated into operations, answering 'If we build it, will they come?' (often the hardest dimension to assess)."
+  },
+  {
+    "question": "What are the two main ways to assess Organizational Feasibility?",
+    "options": [
+      "1) Understand how well project goals align with business objectives and organizational strategies, and 2) Conduct a stakeholder analysis",
+      "1) Calculate ROI and NPV, and 2) Estimate project duration",
+      "1) Check server compatibility, and 2) Measure programmer familiarity with Java",
+      "1) Build a Gantt chart, and 2) Write a project charter"
+    ],
+    "answerIndex": 0,
+    "explanation": "Organizational feasibility is assessed by evaluating strategic alignment with business objectives and conducting a stakeholder analysis (project champion, system users, organizational management, customers, suppliers, etc.)."
+  },
+  {
+    "question": "In the Tune Source Digital Music Download Project case study, who served as the Project Sponsor and Project Champion?",
+    "options": [
+      "Jason Wells",
+      "Carly Edwards, Assistant Vice President of Marketing",
+      "Kenji Sato",
+      "Maria Gonzalez"
+    ],
+    "answerIndex": 1,
+    "explanation": "Carly Edwards (Assistant VP of Marketing) was the project sponsor and project champion on the Tune Source System Request and Executive Summary."
+  },
+  {
+    "question": "What are the four activities involved in Project Management?",
+    "options": [
+      "1) Selecting a project methodology, 2) Creating the project work plan, 3) Identifying project staffing requirements, and 4) Preparing to manage and control the project",
+      "1) Planning, 2) Analysis, 3) Design, and 4) Implementation",
+      "1) Technical feasibility, 2) Economic feasibility, 3) Organizational feasibility, and 4) Risk assessment",
+      "1) Analysis strategy, 2) Requirements gathering, 3) System proposal, and 4) Support plan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Project management involves selecting a methodology, creating the work plan, identifying staffing requirements, and preparing to manage and control the project."
+  },
+  {
+    "question": "Which five deliverables are produced by the project management activities?",
+    "options": [
+      "Work plan, staffing plan, standards list, project charter, and risk assessment",
+      "System request, feasibility study, system proposal, architecture design, and support plan",
+      "Gantt chart, PERT chart, WBS, ROI sheet, and NPV table",
+      "User stories, design prototypes, system prototypes, test cases, and user manuals"
+    ],
+    "answerIndex": 0,
+    "explanation": "Project management produces five deliverables: 1) Work plan, 2) Staffing plan, 3) Standards list, 4) Project charter, and 5) Risk assessment."
+  },
+  {
+    "question": "What is a methodology in Systems Analysis and Design?",
+    "options": [
+      "A formalized approach to implementing the SDLC",
+      "A spreadsheet used to calculate Break-Even Point",
+      "A list of coding indentation rules",
+      "A hardware compatibility checklist"
+    ],
+    "answerIndex": 0,
+    "explanation": "A methodology is a formalized approach to implementing the SDLC."
+  },
+  {
+    "question": "Which of the following lists the four major methodology categories covered in Chapter 2?",
+    "options": [
+      "Waterfall Development, Parallel Development, Rapid Application Development (RAD), and Agile Development",
+      "Planning, Analysis, Design, and Implementation",
+      "Technical, Economic, Organizational, and Operational",
+      "Functional, Technical, Procedural, and Specification"
+    ],
+    "answerIndex": 0,
+    "explanation": "The methodology options are Waterfall Development, Parallel Development, Rapid Application Development (Iterative, System prototyping, Throwaway prototyping), and Agile Development (e.g., Extreme Programming)."
+  },
+  {
+    "question": "How does Waterfall Development proceed through the SDLC phases?",
+    "options": [
+      "Analysts and users proceed sequentially from one phase to the next; once a phase's voluminous deliverables are approved, that phase ends and the next begins",
+      "Analysis, design, and implementation are performed concurrently in 1-week sprints",
+      "The system is split into independent subprojects built simultaneously",
+      "No deliverables are produced until the final system is installed"
+    ],
+    "answerIndex": 0,
+    "explanation": "In Waterfall Development, work proceeds sequentially from phase to phase; once voluminous deliverables (often hundreds of pages) are approved, the phase ends and going backward is difficult."
+  },
+  {
+    "question": "What are the advantages and disadvantages of Waterfall Development?",
+    "options": [
+      "Advantage: Identifies requirements long before programming begins and limits requirement changes. Disadvantage: Design must be completely specified before coding, long wait before delivery, and testing is treated almost as an afterthought",
+      "Advantage: Very fast delivery with unclear requirements. Disadvantage: Produces no documentation",
+      "Advantage: Excellent with unfamiliar technology. Disadvantage: Users work with incomplete versions",
+      "Advantage: Eliminates integration issues. Disadvantage: Requires small teams of under 10 people"
+    ],
+    "answerIndex": 0,
+    "explanation": "Waterfall locks in requirements early and limits scope changes, but requires complete design before programming, has a long delay before delivery, and leaves testing until the end."
+  },
+  {
+    "question": "Why did the Parallel Development methodology evolve, and how does it work?",
+    "options": [
+      "To address the lengthy time frame of Waterfall; a general design for the whole system is performed, then the project is divided into subprojects designed and implemented in parallel before final integration",
+      "To eliminate documentation; programmers pair up and write code without a design phase",
+      "To handle unclear user requirements; throwaway prototypes are built before analysis",
+      "To replace project managers; end-users manage the schedule directly"
+    ],
+    "answerIndex": 0,
+    "explanation": "Parallel development shortens Waterfall's lengthy timeline by performing a general design and dividing the system into subprojects developed concurrently, followed by final integration."
+  },
+  {
+    "question": "What are the disadvantages of Parallel Development?",
+    "options": [
+      "It still suffers from voluminous deliverables, and if subprojects are not completely independent, design decisions in one affect another and final integration is challenging",
+      "It takes longer than Waterfall to deliver a system",
+      "It is rated 'Poor' for complex and reliable systems",
+      "It eliminates the Design Phase completely"
+    ],
+    "answerIndex": 0,
+    "explanation": "Parallel development still requires voluminous deliverables and introduces integration challenges at project end if subprojects are interdependent."
+  },
+  {
+    "question": "What is Rapid Application Development (RAD), and what problem can it introduce regarding user expectations?",
+    "options": [
+      "A collection of methodologies using special techniques and tools to speed up analysis, design, and implementation to get portions of the system to users quickly; it can cause 'scope creep' (feature creep) as user expectations rise",
+      "A strict sequential methodology that prohibits user feedback until system installation; it causes long delays",
+      "A hardware-first methodology that skips software testing; it causes server crashes",
+      "An accounting method for calculating NPV; it causes budget overruns"
+    ],
+    "answerIndex": 0,
+    "explanation": "RAD speeds up development to get working portions to users early, which can cause user expectations to dramatically increase and expand requirements mid-project (scope creep / feature creep)."
+  },
+  {
+    "question": "What are the three specific RAD methodologies covered in Chapter 2?",
+    "options": [
+      "Iterative Development, System Prototyping, and Throwaway Prototyping",
+      "Waterfall, Parallel, and Extreme Programming",
+      "Scrum, DSDM, and Kanban",
+      "Project Initiation, Project Management, and Support Plan"
+    ],
+    "answerIndex": 0,
+    "explanation": "The three RAD approaches are Iterative Development, System Prototyping, and Throwaway Prototyping."
+  },
+  {
+    "question": "How does Iterative Development work, and what is its chief disadvantage?",
+    "options": [
+      "It breaks the project into sequential versions (bundling the most critical requirements into Version 1 via a mini-waterfall) for user feedback; its chief disadvantage is that users work with an intentionally incomplete system at first",
+      "It builds non-working mockups that are discarded; its chief disadvantage is high hardware cost",
+      "It builds all subprojects at the same time; its chief disadvantage is integration failure",
+      "It avoids user feedback until Version 3; its chief disadvantage is poor schedule visibility"
+    ],
+    "answerIndex": 0,
+    "explanation": "Iterative development delivers core requirements quickly in Version 1 and refines subsequent versions from feedback, requiring users to be patient with an initially incomplete system."
+  },
+  {
+    "question": "How does System Prototyping work?",
+    "options": [
+      "It performs analysis, design, and implementation concurrently to quickly build a 'quick and dirty' simplified prototype for user feedback, refining it iteratively until it becomes the installed system",
+      "It builds design prototypes during analysis and design, then throws them away before coding the real system",
+      "It completes 100% of analysis and design documentation before showing anything to users",
+      "It divides the team into functional leads and technical leads without user involvement"
+    ],
+    "answerIndex": 0,
+    "explanation": "System prototyping performs analysis, design, and implementation concurrently to build a minimal 'quick and dirty' prototype that is refined with user feedback until it evolves into the final installed system."
+  },
+  {
+    "question": "What is the main disadvantage of System Prototyping?",
+    "options": [
+      "Lack of careful, methodical analysis prior to design and implementation can result in fundamental design limitations",
+      "It takes longer than Waterfall to show anything to users",
+      "It is rated 'Poor' when user requirements are unclear",
+      "It requires hundreds of pages of upfront documentation"
+    ],
+    "answerIndex": 0,
+    "explanation": "Because system prototyping rushes into building a prototype without thorough upfront analysis, the resulting system may suffer from fundamental design limitations."
+  },
+  {
+    "question": "How does Throwaway Prototyping differ from System Prototyping?",
+    "options": [
+      "Throwaway prototyping builds non-working design prototypes during analysis and design solely to explore design alternatives and clarify issues, then discards them before building the actual system",
+      "Throwaway prototyping evolves the prototype directly into the final production system",
+      "Throwaway prototyping skips the Design Phase entirely",
+      "Throwaway prototyping is rated 'Poor' for complex and reliable systems"
+    ],
+    "answerIndex": 0,
+    "explanation": "Unlike system prototyping (where prototypes become the final system), throwaway prototyping builds lightweight design prototypes to resolve unclear requirements or technical issues and then discards them."
+  },
+  {
+    "question": "According to Figure 2-9 (Criteria for Selecting a Methodology), how does Throwaway Prototyping compare to System Prototyping on complex, reliable systems with unfamiliar technology?",
+    "options": [
+      "Throwaway Prototyping is rated 'Excellent' on all three, whereas System Prototyping is rated 'Poor' on all three",
+      "System Prototyping is rated 'Excellent' on all three, whereas Throwaway Prototyping is rated 'Poor'",
+      "Both are rated 'Poor' on all three criteria",
+      "Both are rated 'Good' on all three criteria"
+    ],
+    "answerIndex": 0,
+    "explanation": "Throwaway Prototyping excels ('Excellent') with unfamiliar technology, complex systems, and reliable systems, while System Prototyping rates 'Poor' in those three areas."
+  },
+  {
+    "question": "Which methodology is rated 'Poor' across ALL six criteria in Figure 2-9 except 'complex' and 'reliable' systems (where it is rated 'Good')?",
+    "options": [
+      "Waterfall Development",
+      "Iterative Development",
+      "Throwaway Prototyping",
+      "Agile Development"
+    ],
+    "answerIndex": 0,
+    "explanation": "Waterfall Development is rated 'Poor' for unclear requirements, unfamiliar technology, short time schedules, and schedule visibility, and 'Good' only for complex and reliable systems."
+  },
+  {
+    "question": "What are the defining characteristics of Agile Development?",
+    "options": [
+      "Programming-centric methodologies that eliminate modeling/documentation overhead in favor of face-to-face communication, using short 1-to-4-week iterative cycles (e.g., XP, Scrum, DSDM)",
+      "Document-heavy methodologies requiring 6 months of planning before writing any code",
+      "Methodologies that prohibit customer contact during development",
+      "Methodologies designed exclusively for hardware infrastructure upgrades"
+    ],
+    "answerIndex": 0,
+    "explanation": "Agile methodologies (such as XP, Scrum, and DSDM) streamline the SDLC by minimizing documentation overhead, emphasizing face-to-face communication, and delivering complete mini-projects in 1–4 week cycles."
+  },
+  {
+    "question": "What are the four core values of Extreme Programming (XP)?",
+    "options": [
+      "Communication, simplicity, feedback, and courage",
+      "Planning, analysis, design, and implementation",
+      "Speed, documentation, hierarchy, and outsourcing",
+      "Feasibility, ROI, NPV, and break-even"
+    ],
+    "answerIndex": 0,
+    "explanation": "Extreme Programming (XP) is built on four core values: communication, simplicity, feedback, and courage."
+  },
+  {
+    "question": "What are the team size limits and system suitability constraints for Extreme Programming (XP)?",
+    "options": [
+      "Recommended only for small groups of developers (not more than 10) on cohesive teams, and not advised for mission-critical or large systems due to minimal analysis/design documentation",
+      "Recommended for large enterprise teams of 50+ developers building mission-critical banking software",
+      "Recommended only when users are unavailable to answer questions",
+      "Recommended only when requirements are 100% frozen upfront"
+    ],
+    "answerIndex": 0,
+    "explanation": "XP is recommended for small, cohesive teams of no more than 10 developers and is not advised for mission-critical applications or large systems where lack of documentation makes maintenance difficult."
+  },
+  {
+    "question": "What does Chapter 2 conclude about choosing between Agile and Waterfall-based methodologies?",
+    "options": [
+      "Organizations must strictly choose 'all agile' or 'all waterfall' for every project",
+      "Suggesting an organization must be 'all agile' or 'all waterfall' is a false choice; hybrid agile-waterfall approaches are evolving because the best methodology depends on project characteristics",
+      "Waterfall is always superior for short schedules",
+      "Agile is always superior for large, mission-critical systems"
+    ],
+    "answerIndex": 1,
+    "explanation": "Choosing 'all agile' or 'all waterfall' is a false choice; many organizations use hybrid approaches because no single methodology is always best."
+  },
+  {
+    "question": "According to industry standards for typical business applications, what percentage of total project effort is spent in each of the four SDLC phases?",
+    "options": [
+      "Planning: 15%, Analysis: 20%, Design: 35%, Implementation: 30%",
+      "Planning: 20%, Analysis: 20%, Design: 30%, Implementation: 30%",
+      "Planning: 10%, Analysis: 25%, Design: 35%, Implementation: 30%",
+      "Planning: 25%, Analysis: 25%, Design: 25%, Implementation: 25%"
+    ],
+    "answerIndex": 0,
+    "explanation": "Industry standards allocate 15% to Planning, 20% to Analysis, 35% to Design, and 30% to Implementation."
+  },
+  {
+    "question": "Using industry standards (15% Planning, 20% Analysis, 35% Design, 30% Implementation), if a project takes 4 person-months in the Planning phase, what is the estimated effort for the remaining three phases combined?",
+    "options": [
+      "22.66 person-months (out of 26.66 total person-months)",
+      "16.00 person-months (out of 20.00 total person-months)",
+      "26.66 person-months (out of 30.66 total person-months)",
+      "12.00 person-months (out of 16.00 total person-months)"
+    ],
+    "answerIndex": 0,
+    "explanation": "Total estimated effort = 4 / 0.15 = 26.66 person-months. Subtracting the 4 person-months already spent in Planning leaves 22.66 person-months (5.33 Analysis + 9.33 Design + 8 Implementation)."
+  },
+  {
+    "question": "What is a Work Breakdown Structure (WBS)?",
+    "options": [
+      "A hierarchically numbered list of tasks needed to accomplish the project objectives, serving as the backbone of the project work plan",
+      "A diagram showing reporting hierarchy from the project manager down to programmers",
+      "A document listing coding indentation rules",
+      "A cash flow projection table"
+    ],
+    "answerIndex": 0,
+    "explanation": "A Work Breakdown Structure (WBS) is a hierarchically numbered list of tasks that serves as the backbone of the project work plan."
+  },
+  {
+    "question": "Which of the following fields are tracked in a project work plan?",
+    "options": [
+      "Task ID, Task Name, Assigned To, Duration, Estimated/Actual Start and Finish Dates, Duration Variance, Dependency, and Status",
+      "ROI, NPV, Break-Even Point, and Intangible Benefits",
+      "Hardware vendor names, IP addresses, and server serial numbers",
+      "User stories, sprint velocity, and burndown rate"
+    ],
+    "answerIndex": 0,
+    "explanation": "A project work plan tracks Task ID, Task Name, Assigned To, Duration, Estimated and Actual Start/Finish dates, Duration variance, Dependencies, and Status."
+  },
+  {
+    "question": "What does Staffing the Project include, and what team size/structure is recommended to reduce complexity?",
+    "options": [
+      "Determining how many people are needed, matching skills to project needs, motivating them, and minimizing conflict; using teams of 8–10 reporting in a hierarchical structure",
+      "Hiring only external consultants; using a flat structure of 50+ developers",
+      "Assigning one person to do all roles; avoiding any reporting structure",
+      "Letting programmers pick their own deadlines without a project manager"
+    ],
+    "answerIndex": 0,
+    "explanation": "Staffing involves sizing the team, matching skills, motivating members, and minimizing conflict, ideally using teams of 8–10 people in a hierarchical reporting structure."
+  },
+  {
+    "question": "In a hierarchical project team structure, what is the difference between a Functional Lead and a Technical Lead?",
+    "options": [
+      "A functional lead manages a group of analysts; a technical lead oversees the progress of programmers and technical staff members",
+      "A functional lead writes SQL queries; a technical lead interviews business executives",
+      "A functional lead approves the budget; a technical lead acts as the project sponsor",
+      "A functional lead manages external vendors; a technical lead manages end-user training"
+    ],
+    "answerIndex": 0,
+    "explanation": "A functional lead manages a group of analysts, whereas a technical lead oversees programmers and technical staff."
+  },
+  {
+    "question": "What is a Project Charter?",
+    "options": [
+      "A document developed by the project manager that lists the project's norms and ground rules (such as work hours, meeting schedules, communication rules, and work plan update procedures)",
+      "The initial request submitted to the steering committee to justify business value",
+      "A legal contract signed with an outsourcing vendor",
+      "A graphical bar chart showing task dependencies"
+    ],
+    "answerIndex": 0,
+    "explanation": "A project charter lists the project's norms and ground rules, including when the team should be at work, when staff meetings occur, how communication happens, and how the work plan is updated."
+  },
+  {
+    "question": "Why are Project Standards created, and where is project documentation typically stored?",
+    "options": [
+      "Standards ensure team members perform tasks in the same way and follow the same procedures; documentation is stored in project binder(s) containing all deliverables and internal communications",
+      "Standards calculate ROI; documentation is stored exclusively in source code comments",
+      "Standards replace the need for testing; documentation is discarded after each phase",
+      "Standards define hardware prices; documentation is kept only by the project sponsor"
+    ],
+    "answerIndex": 0,
+    "explanation": "Standards ensure consistent execution across the team, and project documentation (all deliverables and internal communications) is stored in project binders."
+  },
+  {
+    "question": "Which five types of project standards are listed in Chapter 2?",
+    "options": [
+      "Documentation standards, Coding standards, Procedural standards, Specification requirement standards, and User interface design standards",
+      "Technical, Economic, Organizational, Strategic, and Operational standards",
+      "Waterfall, Parallel, Iterative, Prototyping, and Agile standards",
+      "Planning, Analysis, Design, Implementation, and Maintenance standards"
+    ],
+    "answerIndex": 0,
+    "explanation": "The five types of standards are Documentation, Coding, Procedural, Specification requirement, and User interface design standards."
+  },
+  {
+    "question": "Which type of standard includes rules such as 'On average, every program should include one line of comments for every five lines of code' and 'Indentation should be used to indicate loops'?",
+    "options": [
+      "Documentation standards",
+      "Coding standards",
+      "Procedural standards",
+      "Specification requirement standards"
+    ],
+    "answerIndex": 1,
+    "explanation": "Code headers, indentation rules, and the 1-line-of-comments-per-5-lines-of-code ratio are examples of Coding standards."
+  },
+  {
+    "question": "Which type of standard includes rules such as 'Report to project update meeting on Fridays at 3:30 P.M.' and 'All changes to a requirements document must be approved by the project manager'?",
+    "options": [
+      "Procedural standards",
+      "User interface design standards",
+      "Coding standards",
+      "Documentation standards"
+    ],
+    "answerIndex": 0,
+    "explanation": "Meeting schedules, reporting deadlines, and change-approval procedures fall under Procedural standards."
+  },
+  {
+    "question": "What graphical tools help a project manager depict progress on tasks and clarify critical task dependencies?",
+    "options": [
+      "Gantt chart and PERT chart",
+      "Pie chart and scatter plot",
+      "Entity-relationship diagram and data flow diagram",
+      "Break-even graph and cash flow table"
+    ],
+    "answerIndex": 0,
+    "explanation": "Graphical tools such as a Gantt chart and PERT chart help depict task progress and clarify critical task dependencies."
+  },
+  {
+    "question": "What is a Gantt chart?",
+    "options": [
+      "A horizontal bar chart that shows the same task information as the project work plan in a graphical way, useful for monitoring status at any point in time",
+      "A hierarchical list of numbered project tasks",
+      "A table comparing tangible and intangible benefits",
+      "A list of ground rules for team communication"
+    ],
+    "answerIndex": 0,
+    "explanation": "A Gantt chart is a horizontal bar chart graphically displaying the project work plan's tasks, durations, start/finish dates, and predecessors to monitor status."
+  },
+  {
+    "question": "What is Risk Management in project management, and what information is recorded in a Risk Assessment?",
+    "options": [
+      "The process of assessing and addressing project risks; a risk assessment records each risk's likelihood, potential impact on the project, and ways to address/mitigate the risk",
+      "The process of eliminating all project costs; a risk assessment records ROI and NPV",
+      "The process of hiring programmers; a risk assessment records employee salaries",
+      "The process of designing user screens; a risk assessment records accelerator keys"
+    ],
+    "answerIndex": 0,
+    "explanation": "Risk management assesses and addresses project risks via a Risk Assessment document that evaluates risk likelihood, potential impact, and mitigation strategies."
   }
 ]
